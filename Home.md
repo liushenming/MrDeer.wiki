@@ -1,4 +1,6 @@
 Welcome to the MrDeer wiki!  
-![](http://image.baidu.com/i?ct=503316480&z=0&tn=baiduimagedetail&ipn=d&word=%E9%B9%BF&step_word=&pn=17&spn=0&di=81473413890&pi=&rn=1&is=&istype=2&ie=utf-8&oe=utf-8&in=8654&cl=2&lm=-1&st=-1&cs=1048217502%2C426307515&os=2162374808%2C3927859632&adpicid=0&ln=1000&fr=&fmq=1424228405816_R&ic=0&s=&se=1&sme=0&tab=&width=&height=&face=0&ist=&jit=&cg=&objurl=http%3A%2F%2Fimg.taopic.com%2Fuploads%2Fallimg%2F121223%2F267854-12122320042918.jpg&fromurl=ippr_z2C%24qAzdH3FAzdH3Fooo_z%26e3Bpw5rtv_z%26e3Bv54AzdH3Fp7h7AzdH3Fda8d8dAzdH3Fn8amc9_z%26e3Bip4s)
+
+***
+
 In the wiki,i will introduce how MrDeer works and how to use MrDeer in your project.  
 And then i'll talk about the plan of rewriting MrDeer by js,python,c++ for more projects.  
